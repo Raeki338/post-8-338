@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "88525319484",
+    "firebase_url": "https://pmobfb338-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pmobfb338",
+    "storage_bucket": "pmobfb338.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88525319484:android:2980c099a945d227414239",
+        "android_client_info": {
+          "package_name": "com.raeki.post_8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzOGuDyd_kZ1sMUhGg4w0zAzgXMThR8pw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88525319484:android:1ad86e0c5a52e975414239",
+        "android_client_info": {
+          "package_name": "com.raeki.prak8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzOGuDyd_kZ1sMUhGg4w0zAzgXMThR8pw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
